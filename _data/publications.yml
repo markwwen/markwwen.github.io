@@ -4,7 +4,7 @@ main:
     conference_short: EMNLP
     conference: Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP Main)</strong>, 2026.
     image: ./assets/img/OUTLETS.png
-    pdf: https://arxiv.org/abs/2609.01068
+    pdf: https://aclanthology.org/2026.emnlp-main.366/
     code: https://github.com/LOGO-CUHKSZ/OUTLETS
 
   - title: "Sparsity in Linear Attention Models: Bregman Testing Time Learning"
@@ -12,13 +12,14 @@ main:
     conference_short: EMNLP
     conference: Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP Findings)</strong>, 2026.
     image: ./assets/img/BregNet.png
+    pdf: https://aclanthology.org/2026.findings-emnlp.2246/
 
   - title: "HiSQRot4: SmoothQuant-Rotation HiFloat4 PTQ for W4A4 Text-to-Video Diffusion Models"
     authors: Tian Wang, Wenqi Zeng, <strong class="author-highlight" style="color:#e74d3c;">Weihuang Wen</strong>, Chumin Sun, Yuxuan Chen, Yichuan Liu, Li Zhou, Jie Sun
     conference_short: ICMEW
     conference: IEEE International Conference on Multimedia and Expo Workshops <strong>(ICMEW)</strong>, 2026.
     image: ./assets/img/HiSQRot4.png
-    pdf: https://challenge.gccorg.com/
+    pdf: https://ieeexplore.ieee.org/abstract/document/11720743
     code: https://github.com/WangTian0213/hisqrot4
 
   - title: "HyperPLR: Hypergraph Generation through Projection, Learning, and Reconstruction"
